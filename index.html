@@ -1,0 +1,784 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#242820">
+  <meta name="description" content="Explore men's clothing and contemporary style at Fashion Fever, Bansi, Uttar Pradesh.">
+
+  <meta name="robots" content="index, follow">
+
+  <title>Fashion Fever | Men's Clothing in Bansi</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Main JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    <p>THE ART OF EVERYDAY STYLE</p>
+  </div>
+
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <div class="container header-inner">
+
+      <!-- BRAND -->
+      <a href="#home" class="brand" aria-label="Fashion Fever home">
+
+        <span class="brand-mark">
+          <img
+            src="/logo.jpg"
+            alt="Fashion Fever Logo"
+            class="brand-logo"
+          >
+        </span>
+
+        <span class="brand-copy">
+          <strong>FASHION FEVER</strong>
+          <small>MEN'S CLOTHING</small>
+        </span>
+
+      </a>
+
+
+      <!-- MOBILE MENU BUTTON -->
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+
+      <!-- DESKTOP NAVIGATION -->
+      <nav class="desktop-nav" aria-label="Main navigation">
+
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">Our Story</a>
+        <a href="#visit">Visit Us</a>
+
+      </nav>
+
+
+      <!-- HEADER CTA -->
+      <a href="#collections" class="header-cta">
+        EXPLORE COLLECTION
+      </a>
+
+    </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Story</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Enquire Now</a>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+
+        <span class="eyebrow light-eyebrow">
+          STYLE THAT SPEAKS
+        </span>
+
+        <h1>
+          Made for the<br>
+          <em>Modern Man.</em>
+        </h1>
+
+        <p>
+          Discover effortless style, timeless essentials
+          and contemporary men's clothing at Fashion Fever.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#collections" class="btn btn-gold">
+            EXPLORE COLLECTIONS
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a href="#about" class="text-link light-link">
+            DISCOVER OUR STORY
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>BANSI, UTTAR PRADESH</span>
+        <span>STYLE. EVERY DAY.</span>
+      </div>
+
+    </section>
+
+
+    <!-- INTRO SECTION -->
+    <section class="intro section-padding">
+
+      <div class="container intro-grid">
+
+        <div>
+
+          <span class="eyebrow">
+            FASHION, REDEFINED
+          </span>
+
+          <h2>
+            Style is not just<br>
+            what you wear.
+          </h2>
+
+        </div>
+
+        <div class="intro-description">
+
+          <p>
+            It's how you express yourself. Explore men's
+            clothing inspired by everyday confidence,
+            modern sensibilities and timeless style.
+          </p>
+
+          <a href="#collections" class="underlined-link">
+            EXPLORE THE COLLECTION
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- COLLECTIONS SECTION -->
+    <section class="collections section-padding" id="collections">
+
+      <div class="container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-heading">
+
+          <div>
+            <span class="eyebrow">
+              CURATED FOR YOU
+            </span>
+
+            <h2>Explore Collections</h2>
+          </div>
+
+          <p>
+            Find your style. Make it yours.
+          </p>
+
+        </div>
+
+
+        <!-- COLLECTION FILTERS -->
+        <div
+          class="filter-list"
+          role="group"
+          aria-label="Filter collections"
+        >
+
+          <button
+            class="filter-btn active"
+            type="button"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            All
+          </button>
+
+          <button
+            class="filter-btn"
+            type="button"
+            data-filter="casual"
+            aria-pressed="false"
+          >
+            Casual Wear
+          </button>
+
+          <button
+            class="filter-btn"
+            type="button"
+            data-filter="formal"
+            aria-pressed="false"
+          >
+            Formal Wear
+          </button>
+
+          <button
+            class="filter-btn"
+            type="button"
+            data-filter="denim"
+            aria-pressed="false"
+          >
+            Denim
+          </button>
+
+          <button
+            class="filter-btn"
+            type="button"
+            data-filter="ethnic"
+            aria-pressed="false"
+          >
+            Ethnic Wear
+          </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+        <div class="product-grid">
+
+          <!-- PRODUCT 01 -->
+          <article class="product-card" data-category="casual">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=900&q=85"
+                alt="Casual men's shirt style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">01</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="Casual Shirts"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>Casual Shirts</h3>
+                <p>Relaxed everyday style</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUCT 02 -->
+          <article class="product-card" data-category="formal">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85"
+                alt="Formal men's clothing style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">02</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="Formal Wear"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>Formal Wear</h3>
+                <p>Refined and timeless</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUCT 03 -->
+          <article class="product-card" data-category="casual">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+                alt="Men's T-shirt style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">03</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="T-Shirts"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>T-Shirts</h3>
+                <p>Everyday essentials</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUCT 04 -->
+          <article class="product-card" data-category="denim">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85"
+                alt="Denim jeans style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">04</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="Denim and Jeans"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>Denim & Jeans</h3>
+                <p>Classic everyday denim</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUCT 05 -->
+          <article class="product-card" data-category="formal">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85"
+                alt="Men's jacket style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">05</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="Jackets"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>Jackets</h3>
+                <p>Layer up in style</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- PRODUCT 06 -->
+          <article class="product-card" data-category="ethnic">
+
+            <div class="product-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85"
+                alt="Traditional clothing style reference"
+                loading="lazy"
+              >
+
+              <span class="product-number">06</span>
+
+              <button
+                class="product-action"
+                type="button"
+                data-product="Ethnic Wear"
+              >
+                ENQUIRE ↗
+              </button>
+
+            </div>
+
+            <div class="product-info">
+
+              <div>
+                <h3>Ethnic Wear</h3>
+                <p>Traditional with a modern touch</p>
+              </div>
+
+              <span class="product-arrow" aria-hidden="true">↗</span>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="catalogue-note">
+          Images are illustrative style references, not confirmed
+          store inventory. Product availability and details can
+          be updated after store verification.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT / OUR STORY -->
+    <section class="about section-padding" id="about">
+
+      <div class="container about-grid">
+
+        <!-- BRAND PANEL -->
+        <div class="about-brand-panel">
+
+          <div class="about-brand-content">
+
+            <div class="about-round-logo">
+
+              <img
+                src="/logo.jpg"
+                alt="Fashion Fever original brand logo"
+                class="story-logo"
+                loading="lazy"
+              >
+
+            </div>
+
+            <p>FASHION FEVER</p>
+
+            <small>MEN'S CLOTHING · BANSI</small>
+
+          </div>
+
+        </div>
+
+
+        <!-- ABOUT CONTENT -->
+        <div class="about-copy">
+
+          <span class="eyebrow">
+            ABOUT FASHION FEVER
+          </span>
+
+          <h2>
+            For every side<br>
+            of your <em>style.</em>
+          </h2>
+
+          <p>
+            Fashion Fever brings men's clothing and style
+            inspiration together in one place. From everyday
+            looks to occasions that matter, discover styles
+            that help you express yourself.
+          </p>
+
+          <a href="#visit" class="underlined-link">
+            FIND US IN BANSI
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- VISIT SECTION -->
+    <section class="visit section-padding" id="visit">
+
+      <div class="container visit-grid">
+
+        <!-- VISIT INFORMATION -->
+        <div class="visit-copy">
+
+          <span class="eyebrow">
+            COME SAY HELLO
+          </span>
+
+          <h2>
+            Style is closer<br>
+            than you think.
+          </h2>
+
+          <p>
+            Visit Fashion Fever in Bansi, Uttar Pradesh.
+            Connect with the store for product and
+            availability enquiries.
+          </p>
+
+          <div class="visit-address">
+
+            <span>LOCATION</span>
+
+            <strong>
+              Bansi, Siddharth Nagar,<br>
+              Uttar Pradesh, India
+            </strong>
+
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Fashion+Fever+Bansi+Uttar+Pradesh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-dark"
+          >
+            VIEW ON MAPS ↗
+          </a>
+
+        </div>
+
+
+        <!-- MAP -->
+        <div class="map-frame">
+
+          <iframe
+            title="Fashion Fever Bansi map search"
+            src="https://maps.google.com/maps?q=Fashion%20Fever%20Bansi%20Uttar%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT CTA -->
+    <section class="contact-cta" id="contact">
+
+      <div class="container contact-inner">
+
+        <span class="eyebrow light-eyebrow">
+          LET'S CONNECT
+        </span>
+
+        <h2>
+          Looking for your<br>
+          <em>next favourite look?</em>
+        </h2>
+
+        <p>
+          Have a question about men's clothing?
+          Get in touch with Fashion Fever.
+        </p>
+
+        <button
+          class="btn btn-gold"
+          type="button"
+          data-whatsapp
+        >
+          MAKE AN ENQUIRY
+          <span aria-hidden="true">↗</span>
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="container footer-main">
+
+      <!-- FOOTER BRAND -->
+      <div class="footer-brand">
+
+        <a href="#home" class="brand">
+
+          <span class="brand-mark">
+
+            <img
+              src="/logo.jpg"
+              alt="Fashion Fever Logo"
+              class="brand-logo"
+              loading="lazy"
+            >
+
+          </span>
+
+          <span class="brand-copy">
+            <strong>FASHION FEVER</strong>
+            <small>MEN'S CLOTHING</small>
+          </span>
+
+        </a>
+
+        <p>
+          Style that speaks. Confidence that lasts.
+        </p>
+
+      </div>
+
+
+      <!-- FOOTER LINKS -->
+      <div class="footer-links">
+
+        <span class="footer-heading">
+          EXPLORE
+        </span>
+
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">Our Story</a>
+        <a href="#visit">Visit Us</a>
+
+      </div>
+
+
+      <!-- FOOTER LOCATION -->
+      <div class="footer-links">
+
+        <span class="footer-heading">
+          LOCATION
+        </span>
+
+        <p>
+          Bansi, Siddharth Nagar,<br>
+          Uttar Pradesh, India
+        </p>
+
+        <a href="#contact">
+          Enquiries ↗
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="container footer-bottom">
+
+      <p>
+        © <span id="currentYear"></span>
+        Fashion Fever. All rights reserved.
+      </p>
+
+      <a href="#home">
+        BACK TO TOP ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    href="https://wa.me/919140593158"
+    class="floating-whatsapp"
+    data-whatsapp
+    aria-label="Contact Fashion Fever on WhatsApp"
+  >
+
+    <svg
+      viewBox="0 0 32 32"
+      width="27"
+      height="27"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+
+      <path
+        fill="currentColor"
+        d="M16.01 3C8.84 3 3.01 8.83 3.01 16c0 2.3.61 4.55 1.77 6.53L3 29l6.64-1.74A12.94 12.94 0 0 0 16 29h.01C23.18 29 29 23.17 29 16S23.18 3 16.01 3Zm0 23.8h-.01c-1.98 0-3.92-.53-5.61-1.54l-.4-.24-3.94 1.03 1.05-3.84-.26-.42A10.76 10.76 0 0 1 5.2 16c0-5.96 4.85-10.8 10.81-10.8 2.89 0 5.6 1.13 7.64 3.17A10.73 10.73 0 0 1 26.8 16c0 5.96-4.84 10.8-10.79 10.8Zm5.93-8.09c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.38.48-.56.16-.19.21-.32.32-.53.1-.22.05-.4-.03-.56-.08-.16-.72-1.75-.99-2.4-.26-.63-.53-.54-.72-.55h-.62c-.22 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.11 1.32 3.33.16.21 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.25 1.47.22 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.14-.29-.22-.61-.38Z"
+      />
+
+    </svg>
+
+  </a>
+
+</body>
+</html>
